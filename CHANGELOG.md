@@ -1,0 +1,26 @@
+# Changelog
+
+All notable changes to this project are listed here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- GitHub Actions CI that installs, builds and smoke tests all four exercises.
+- Dependabot for npm and GitHub Actions updates.
+- Issue and pull request templates, CONTRIBUTING and SECURITY notes.
+
+## [1.0.0] - 2026-12-16
+
+### Added
+
+- Exercise 1: minimal Express server with a `/hello` route (CommonJS).
+- Exercise 2: the same server with ES modules, arrow functions, async/await and `/api/names`.
+- Exercise 3: TypeScript rewrite with custom types, interfaces and `/api/weather/:zipcode`.
+- Exercise 4: React 18 page (JSX + Babel in the browser) served at `/components/weather`.
+- A README for the repository and for each exercise.
+
+[Unreleased]: https://github.com/yaserh00z/complete-developer-exercises/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/yaserh00z/complete-developer-exercises/releases/tag/v1.0.0
