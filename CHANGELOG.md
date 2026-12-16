@@ -10,7 +10,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 - GitHub Actions CI that installs, builds and smoke tests all four exercises.
 - Dependabot for npm and GitHub Actions updates.
-- Issue and pull request templates, CONTRIBUTING and SECURITY notes.
+- Issue and pull request templates, CONTRIBUTING, SECURITY and a code of conduct.
+- Dependabot alerts, secret scanning with push protection and CodeQL code scanning.
+
+### Changed
+
+- Express 5 in exercises 1 and 2, and GitHub Actions `checkout` and `setup-node` to v7.
 
 ## [1.0.0] - 2026-12-16
 
