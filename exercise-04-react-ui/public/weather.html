@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather Component</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+      function App() {
+        const WeatherComponent = (props) => {
+          const [count, setCount] = React.useState(0);
+
+          React.useEffect(() => {
+            setCount(1);
+          }, []);
+
+          const CounterButton = ({ count, onClick }) => {
+            const style = {
+              marginTop: "12px",
+              padding: "8px 12px",
+              border: "1px solid #999",
+              borderRadius: "6px",
+              cursor: "pointer",
+              backgroundColor: count % 2 === 0 ? "#d1fae5" : "#fee2e2",
+            };
+
+            return (
+              <button style={style} onClick={onClick}>
+                Custom button: {count} is {count % 2 === 0 ? "even" : "odd"}
+              </button>
+            );
+          };
+
+          return (
+            <div>
+              <h1 onClick={() => setCount(count + 1)}>
+                The weather is {props.weather}, and the counter shows {count}
+              </h1>
+              <CounterButton count={count} onClick={() => setCount(count + 1)} />
+            </div>
+          );
+        };
+
+        return <WeatherComponent weather="sunny" />;
+      }
+
+      const container = document.getElementById("root");
+      const root = ReactDOM.createRoot(container);
+      root.render(<App />);
+    </script>
+  </body>
+</html>
