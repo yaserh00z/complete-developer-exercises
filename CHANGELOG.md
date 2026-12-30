@@ -8,7 +8,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ### Added
 
-- GitHub Actions CI that installs, builds and smoke tests all four exercises.
+- Exercise 5: the Express and React application refactored to Next.js with the `pages` router,
+  page routes for `/hello` and `/components/weather`, and API routes for `/api/names` and
+  `/api/weather/:zipcode`.
+- GitHub Actions CI that installs, builds and smoke tests all five exercises.
 - Dependabot for npm and GitHub Actions updates.
 - Issue and pull request templates, CONTRIBUTING, SECURITY and a code of conduct.
 - Dependabot alerts, secret scanning with push protection and CodeQL code scanning.
